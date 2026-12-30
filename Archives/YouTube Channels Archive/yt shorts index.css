@@ -6,10 +6,30 @@ img {
 
 .deleted-short {background-color: rgba(255, 0, 0, 0.4);}
 
+.short a,
+.short a:visited {
+    color: #fff;
+    text-decoration: none;
+}
+
 #pfp {
     width: 150px;
     float: left;
     margin-right: 20px;
+}
+
+/* ===== SEARCH BAR ===== */
+.toolbar {
+    display: flex;
+    align-items: center;
+}
+.toolbar .videoToggles {flex-shrink: 0;}
+#searchInput {
+    margin: 0 10px 10px auto; /* "auto" pushes it to the right */
+    padding: 6px;
+    width: 200px;
+    min-width: 0;
+    font: inherit;
 }
 
 .thumb {
